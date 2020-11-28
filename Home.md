@@ -1,1 +1,1 @@
-Welcome to the cov19-hm wiki!
+- [分析結果](Report)
