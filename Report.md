@@ -7,9 +7,25 @@
 * 平均気温26℃以上かつ容積絶対湿度20g/㎥以上で感染拡大が生じている。
 * 高温/多湿時に感染者が増加しているため、クーラーによる冷房/除湿効果で、密閉状態で換気の悪い屋内環境を形成した可能性がある。
 
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/hokkaido-tvh-contour.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/tokyo-tvh-cont.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/kanagawa-tvh-cont.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/aichi-tvh-cont.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/osaka-tvh-cont.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/fukuoka-tvh-cont.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/okinawa-tvh-cont.jpg)
+
 ### 歓楽街
 * 無窓居室かつノーマスクで接客する場合、高リスクの可能性がある。
 * 罹患率ヒートマップを見る限り、歓楽街が夏場の感染拠点の可能性がある。
+
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/hokkaido-all.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/tokyo-hm.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/kanagawa-hm.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/nagoya-hm.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/osaka-hm.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/fukuoka-hm.jpg)
+![](https://raw.githubusercontent.com/geneasyura/cov19-hm/master/docs/images/okinawa-hm.jpg)
 
 ### 人口密度
 * 因果関係は別として、人口密度（若年層/労働人口分布）と罹患率に相関がある。
